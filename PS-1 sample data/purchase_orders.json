@@ -1,0 +1,26 @@
+[
+  {
+    "po_number": "PO-101",
+    "valid_until": "2027-03-31",
+    "vendor": "Aster Supplies",
+    "buyer": "Cedar Works",
+    "issue_date": "2026-11-23",
+    "currency": "INR",
+    "total_inr": 100000,
+    "items": [{"description": "Workplace consumables kit", "quantity": "100", "unit_price": "1000.00"}],
+    "tax_inclusive": true,
+    "status": "open"
+  },
+  {
+    "po_number": "PO-102",
+    "valid_until": "2027-06-30",
+    "vendor": "Aster Supplies",
+    "buyer": "Cedar Works",
+    "issue_date": "2026-11-23",
+    "currency": "INR",
+    "total_inr": 80000,
+    "items": [{"description": "Workplace consumables kit", "quantity": "80", "unit_price": "1000.00"}],
+    "tax_inclusive": true,
+    "status": "open"
+  }
+]

@@ -1,0 +1,6 @@
+streamlit[pdf]>=1.50,<2
+pypdf>=5,<7
+psycopg[binary]>=3.2,<4
+rapidocr-onnxruntime>=1.4.4,<2
+pypdfium2>=4.30,<6
+Pillow>=10

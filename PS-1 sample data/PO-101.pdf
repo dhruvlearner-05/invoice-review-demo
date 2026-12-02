@@ -1,0 +1,176 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 2536
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.145098 .243137 .262745 rg
+BT /F2 19 Tf 22.8 TL ET
+BT 1 0 0 1 48 770 Tm (Cedar Works) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 468.67 773 Tm (PROCUREMENT) Tj T* ET
+.784314 .831373 .823529 RG
+n 48 746 m 547 746 l S
+.145098 .243137 .262745 rg
+BT /F2 32 Tf 38.4 TL ET
+BT 1 0 0 1 48 692 Tm (Purchase order) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 658 Tm (Purchase order number: PO-101) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 635 Tm (Issue date: 2026-11-23) Tj T* ET
+BT /F1 11 Tf 13.2 TL 1 0 0 1 48 612 Tm (Valid through: 2027-03-31) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 48 550 Tm (SUPPLIER) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 15 Tf 18 TL ET
+BT 1 0 0 1 48 526 Tm (Aster Supplies) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 324 550 Tm (BILL TO) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 15 Tf 18 TL ET
+BT 1 0 0 1 324 526 Tm (Cedar Works) Tj T* ET
+.784314 .831373 .823529 RG
+n 48 490 m 547 490 l S
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 48 460 Tm (DESCRIPTION) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 296.496 460 Tm (QTY) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 368.997 460 Tm (UNIT PRICE) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 507.508 460 Tm (AMOUNT) Tj T* ET
+.784314 .831373 .823529 RG
+n 48 445 m 547 445 l S
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 418 Tm (Workplace consumables kit) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 296.652 418 Tm (100) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 377.188 418 Tm (1,000.00) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 491.956 418 Tm (100,000.00) Tj T* ET
+.784314 .831373 .823529 RG
+n 48 392 m 547 392 l S
+.145098 .243137 .262745 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 48 351 Tm (Order total) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 434.936 351 Tm (INR 100,000.00) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 320 Tm (All prices include applicable taxes.) Tj T* ET
+.784314 .831373 .823529 RG
+n 48 85 m 547 85 l S
+.145098 .243137 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 48 62 Tm (Fictional sample document) Tj T* ET
+.145098 .243137 .262745 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 529.486 62 Tm (1 / 1) Tj T* ET
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220261130124219\05305\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261130124219\05305\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (PO\055101)
+/Trapped /False
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000341 00000 n 
+0000002929 00000 n 
+0000002970 00000 n 
+0000003077 00000 n 
+0000003189 00000 n 
+trailer
+<<
+/Size 9
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <024507ab4011047a258343f881339a46> <024507ab4011047a258343f881339a46> ]
+>>
+startxref
+3479
+%%EOF
