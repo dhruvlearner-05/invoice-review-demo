@@ -108,7 +108,8 @@ def remaining(db, order):
         "SELECT COALESCE(SUM(amount), 0) FROM runs WHERE po=? AND status='approved'",
         (order["po_number"],),
     ).fetchone()
-    return paise(order["total_inr"]) - spent
+    # PostgreSQL returns SUM(bigint) as Decimal. Both operands are whole paise.
+    return paise(order["total_inr"]) - int(spent)
 
 
 def item_key(description):
