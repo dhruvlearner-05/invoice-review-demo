@@ -335,6 +335,10 @@ def submit_review(db, orders, parent_id, *, reviewer_reason, reject=False):
 
 
 def reset_demo(db):
+    if not isinstance(db, sqlite3.Connection):
+        with db.transaction():
+            db.execute("TRUNCATE TABLE runs, original_pdfs, run_activity, manual_reviews RESTART IDENTITY")
+        return
     with ledger_write(db):
         db.execute("DELETE FROM original_pdfs")
         db.execute("DELETE FROM run_activity")

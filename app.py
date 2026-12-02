@@ -211,7 +211,7 @@ def manual_review(db, orders, database_errors):
 
 def reset_control(db):
     with st.popover("Reset demo"):
-        st.warning("Clear all invoice runs, reviews and activities from this ledger for everyone using it? Both PO balances will return to their starting amounts.")
+        st.warning("Clear this shared ledger? This removes all runs, reviews and activities, restores the PO balances, and restarts numbering at Run 1.")
         if st.button("Confirm reset", type="primary"):
             reset_demo(db)
             st.session_state.clear()
